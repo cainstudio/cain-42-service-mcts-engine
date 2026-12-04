@@ -1,0 +1,11 @@
+{
+ "service": "mcts-engine",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "============================== 18 passed in 2.70s ==============================",
+ "test_files": 2,
+ "seconds": 4.43,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": []
+}
